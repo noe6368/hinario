@@ -1,0 +1,32 @@
+{
+  "name": "Hinário IEIA - Hinos de Luz e Amor + Coros",
+  "short_name": "Hinário IEIA",
+  "description": "Hinos de Luz e Amor + Coros, em português e em Chokwe.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "pt",
+  "background_color": "#3101da",
+  "theme_color": "#2f4f4f",
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #222222;
+}
+
+header {
+  background: #2f4f4f;
+  color: white;
+  text-align: center;
+  padding: 16px;
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 1.6rem;
+}
+
+#busca {
+  font-size: 1.1rem;
+  padding: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+main {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+button {
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.grande {
+  display: block;
+  width: 100%;
+  padding: 22px;
+  margin-bottom: 16px;
+  background: #2f4f4f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+
+.voltar {
+  padding: 8px 14px;
+  margin-bottom: 10px;
+  background: #e6e6e6;
+  border: none;
+  border-radius: 6px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 14px;
+  margin-bottom: 6px;
+  background: #f4f4f4;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+}
+
+pre {
+  font-family: inherit;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.favorito {
+  display: block;
+  margin: 0 auto 14px auto;
+  padding: 10px 18px;
+  background: #fff4d6;
+  border: 2px solid #e0a800;
+  border-radius: 20px;
+}
+
+.compartilhar {
+  display: block;
+  margin: 0 auto 14px auto;
+  padding: 10px 18px;
+  background: #e0f0e8;
+  border: 2px solid #2f4f4f;
+  border-radius: 20px;
+}
+
+.mensagem {
+  text-align: center;
+  background: #2f4f4f;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* FUNDO DO HINO */
+#hino {
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.fundos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.cor {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid #888888;
+}
+
+.cor.escolhida {
+  border: 4px solid #2f4f4f;
+}
+
+.cor-branco { background: #ffffff; }
+.cor-creme  { background: #fdf3d8; }
+.cor-verde  { background: #e3f1e6; }
+.cor-azul   { background: #e1edf8; }
+.cor-escuro { background: #1e1e1e; }
+
+#hino.fundo-branco,
+#exemplo.fundo-branco { background: #ffffff; color: #222222; }
+#hino.fundo-creme,
+#exemplo.fundo-creme  { background: #fdf3d8; color: #2b2b2b; }
+#hino.fundo-verde,
+#exemplo.fundo-verde  { background: #e3f1e6; color: #1f2d24; }
+#hino.fundo-azul,
+#exemplo.fundo-azul   { background: #e1edf8; color: #1b2a3a; }
+#hino.fundo-escuro,
+#exemplo.fundo-escuro { background: #1e1e1e; color: #f0f0f0; }
+
+.rotulo {
+  text-align: center;
+  font-weight: bold;
+}
+
+.exemplo {
+  padding: 16px;
+  margin-top: 14px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.compartilhar {
+  margin-top: 16px;
+}
+
+/* CONFIGURAÇÕES AVANÇADAS */
+:root {
+  --tamanho-letra: 20px;
+  --fonte-letra: Arial, sans-serif;
+  --altura-linha: 1.6;
+  --alinhamento-letra: left;
+}
+
+pre,
+.exemplo {
+  font-family: var(--fonte-letra);
+  font-size: var(--tamanho-letra);
+  line-height: var(--altura-linha);
+  text-align: var(--alinhamento-letra);
+  white-space: pre-wrap;
+}
+
+.grupo {
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.grupo h3 {
+  margin: 0 0 12px 0;
+  font-size: 1.1rem;
+}
+
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.linha select {
+  font-size: 1rem;
+  padding: 6px;
+}
+
+.linha input[type="range"] {
+  flex: 1;
+}
+
+.linha input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+}
+
+.nota {
+  font-size: 0.9rem;
+  color: #666666;
+}
+
+.centro {
+  text-align: center;
+}
+
+.perigo {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fde8e8;
+  border: 2px solid #c0392b;
+  border-radius: 8px;
+}
+
+/* TEMA ESCURO DO APLICATIVO */
+body.tema-escuro {
+  background: #121212;
+  color: #eeeeee;
+}
+
+body.tema-escuro ul li button {
+  background: #222222;
+  color: #eeeeee;
+  border-color: #444444;
+}
+
+body.tema-escuro .voltar {
+  background: #333333;
+  color: #eeeeee;
+}
+
+body.tema-escuro .grupo {
+  border-color: #444444;
+}
+
+body.tema-escuro .linha select {
+  background: #222222;
+  color: #eeeeee;
+}
+
+body.tema-escuro .nota {
+  color: #aaaaaa;
+}
+
+/* CAPA AO ABRIR O APLICATIVO */
+.capa {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #3101da 0%, #5a01db 25%,
+    #b202da 50%, #fa01df 75%, #fd0ff5 100%);
+  transition: opacity 0.6s;
+  cursor: pointer;
+}
+
+.capa img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.capa.some {
+  opacity: 0;
+}
+
+/* ÍNDICE COMO NO LIVRO: título ........ número */
+ul li button {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.titulo-item {
+  display: flex;
+  flex: 1;
+  align-items: baseline;
+}
+
+.titulo-item::after {
+  content: "";
+  flex: 1;
+  margin: 0 6px;
+  border-bottom: 2px dotted currentColor;
+  opacity: 0.4;
+}
+
+.numero-item {
+  min-width: 2.2em;
+  text-align: right;
+  font-weight: bold;
+}
+
+/* BOTÕES ANTERIOR E PRÓXIMO DENTRO DO HINO */
+.navegacao {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.navegacao button {
+  flex: 1;
+  padding: 12px;
+  font-size: 1.05rem;
+  color: #222222;
+  background: #e0f0e8;
+  border: 2px solid #2f4f4f;
+  border-radius: 8px;
+}
+
+.navegacao button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* TÍTULOS DAS SEÇÕES DO ÍNDICE */
+.secao {
+  margin: 22px 0 10px 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* TELA SOBRE */
+.cartao {
+  margin-bottom: 14px;
+  padding: 14px;
+  text-align: center;
+  background: #f7f7f7;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+}
+
+.cartao h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3rem;
+}
+
+.cartao p {
+  margin: 6px 0;
+}
+
+.destaque {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.versiculo {
+  background: #fff4d6;
+  border-color: #e0a800;
+  color: #2b2b2b;
+  font-size: 1.15rem;
+  font-style: italic;
+}
+
+.referencia {
+  font-weight: bold;
+  font-style: normal;
+}
+
+body.tema-escuro .cartao {
+  background: #1e1e1e;
+  border-color: #444444;
+}
+
+body.tema-escuro .versiculo {
+  background: #3a3220;
+  border-color: #8a6d12;
+  color: #f5e9c6;
+}
+
+/* BOTÃO FALAR COM O PROGRAMADOR (WhatsApp) */
+.botao-whatsapp {
+  display: block;
+  margin: 14px 0;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: #128c4a;
+  border-radius: 10px;
+}

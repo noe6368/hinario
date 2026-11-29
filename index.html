@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hinário IEIA</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2f4f4f">
+  <link rel="icon" type="image/png" href="icone-192.png">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Hinário IEIA">
+</head>
+<body>
+  <!-- CAPA: aparece ao abrir o aplicativo -->
+  <div class="capa" id="capa">
+    <img src="capa.jpg" alt="Hinos de Luz e Amor + Coros">
+  </div>
+
+  <header>
+    <h1>Hinário IEIA</h1>
+    <input type="search" id="busca"
+           placeholder="Pesquisar por número ou letra">
+  </header>
+
+  <main>
+    <!-- TELA 1: INÍCIO -->
+    <section id="inicio">
+      <button class="grande" id="btnPt">Coros em Português</button>
+      <button class="grande" id="btnChokwe">Coros em Chokwe</button>
+      <button class="grande" id="btnFavoritos">Favoritos</button>
+      <button class="grande" id="btnConfiguracoes">Configurações</button>
+      <button class="grande" id="btnSobre">Sobre</button>
+    </section>
+
+    <!-- TELA 2: ÍNDICE DE UMA LÍNGUA -->
+    <section id="indice" hidden>
+      <button class="voltar" id="voltarInicio">Voltar ao início</button>
+      <h2 id="tituloIndice"></h2>
+      <ul id="listaIndice"></ul>
+    </section>
+
+    <!-- TELA: FAVORITOS -->
+    <section id="favoritos" hidden>
+      <button class="voltar" id="voltarFavoritos">Voltar ao início</button>
+      <h2>Favoritos</h2>
+      <ul id="listaFavoritos"></ul>
+    </section>
+
+    <!-- TELA: CONFIGURAÇÕES -->
+    <section id="configuracoes" hidden>
+      <button class="voltar" id="voltarConfiguracoes">Voltar ao início</button>
+      <h2>Configurações</h2>
+
+      <div class="grupo">
+        <h3>Aparência da letra</h3>
+
+        <p class="rotulo">Fundo</p>
+        <div class="fundos">
+          <button class="cor cor-branco" data-fundo="branco" title="Branco"></button>
+          <button class="cor cor-creme" data-fundo="creme" title="Creme"></button>
+          <button class="cor cor-verde" data-fundo="verde" title="Verde"></button>
+          <button class="cor cor-azul" data-fundo="azul" title="Azul"></button>
+          <button class="cor cor-escuro" data-fundo="escuro" title="Escuro"></button>
+        </div>
+
+        <div class="linha">
+          <label for="cfgCorTexto">Cor do texto</label>
+          <select id="cfgCorTexto">
+            <option value="auto">Automática</option>
+            <option value="preto">Preto</option>
+            <option value="azul">Azul escuro</option>
+            <option value="verde">Verde escuro</option>
+            <option value="marrom">Marrom</option>
+            <option value="branco">Branco</option>
+          </select>
+        </div>
+
+        <div class="linha">
+          <label for="cfgTamanho">Tamanho</label>
+          <input type="range" id="cfgTamanho" min="14" max="44" step="1">
+          <span id="valorTamanho"></span>
+        </div>
+
+        <div class="linha">
+          <label for="cfgFonte">Tipo de letra</label>
+          <select id="cfgFonte">
+            <option value="simples">Simples</option>
+            <option value="serifa">Com serifa</option>
+            <option value="legivel">Bem legível</option>
+            <option value="maquina">Máquina de escrever</option>
+          </select>
+        </div>
+
+        <div class="linha">
+          <label for="cfgEspacamento">Espaço entre linhas</label>
+          <select id="cfgEspacamento">
+            <option value="compacto">Pequeno</option>
+            <option value="normal">Normal</option>
+            <option value="amplo">Grande</option>
+          </select>
+        </div>
+
+        <div class="linha">
+          <label for="cfgAlinhamento">Alinhamento</label>
+          <select id="cfgAlinhamento">
+            <option value="esquerda">À esquerda</option>
+            <option value="centro">Centralizado</option>
+          </select>
+        </div>
+
+        <p class="rotulo">Exemplo</p>
+        <div class="exemplo" id="exemplo">1.
+Louvai ao Senhor, ó minh'alma,
+Pois bom é o Seu amor;
+Em todo o caminho da vida
+Nos guarda o Seu favor.</div>
+        <p class="nota">Se a letra sumir, escolha a cor do texto Automática.</p>
+      </div>
+
+      <div class="grupo">
+        <h3>Leitura</h3>
+        <div class="linha">
+          <label for="cfgNumeros">Mostrar números das estrofes</label>
+          <input type="checkbox" id="cfgNumeros">
+        </div>
+        <div class="linha">
+          <label for="cfgTelaAcesa">Manter a tela acesa no hino</label>
+          <input type="checkbox" id="cfgTelaAcesa">
+        </div>
+        <p class="nota" id="notaTelaAcesa"></p>
+      </div>
+
+      <div class="grupo">
+        <h3>Aplicativo</h3>
+        <div class="linha">
+          <label for="cfgTema">Tema do aplicativo</label>
+          <select id="cfgTema">
+            <option value="claro">Claro</option>
+            <option value="escuro">Escuro</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grupo">
+        <h3>Dados</h3>
+        <button class="perigo" id="btnApagarFavoritos">Apagar todos os favoritos</button>
+        <button class="perigo" id="btnRestaurar">Restaurar configurações padrão</button>
+        <p class="mensagem" id="mensagemConfig" hidden></p>
+      </div>
+
+      <p class="nota centro" id="sobre"></p>
+    </section>
+
+    <!-- TELA: SOBRE O APLICATIVO -->
+    <!-- Para mudar os textos desta tela, é só editar aqui. -->
+    <section id="telaSobre" hidden>
+      <button class="voltar" id="voltarSobre">Voltar ao início</button>
+      <h2>Sobre o aplicativo</h2>
+
+      <div class="cartao">
+        <h3>Hinos de Luz e Amor + Coros</h3>
+        <p>Hinário da IEIA</p>
+        <p class="nota" id="contagemSobre"></p>
+      </div>
+
+      <div class="cartao versiculo">
+        <p>“Aquele que oferece o sacrifício de louvor me glorificará.”</p>
+        <p class="referencia">Salmos 50:23</p>
+      </div>
+
+      <div class="cartao">
+        <p class="rotulo">Desenvolvido por</p>
+        <p class="destaque">Fernando Noé</p>
+        <p>IEIC — Igreja Evangélica dos Irmãos em Cristo</p>
+        <p>FN Tecnologia e Inovação</p>
+      </div>
+
+      <a class="botao-whatsapp" id="linkWhatsapp" target="_blank" rel="noopener">
+        Falar com o programador
+      </a>
+
+      <p class="nota centro">Versão 1.0 · 2026</p>
+      <p class="nota centro">© 2026 FN Tecnologia e Inovação.<br>
+        O aplicativo foi desenvolvido por Fernando Noé.<br>
+        Os hinos pertencem ao hinário da IEIA.</p>
+    </section>
+
+    <!-- TELA 3: RESULTADOS DA PESQUISA -->
+    <section id="resultados" hidden>
+      <h2>Resultados</h2>
+      <ul id="listaResultados"></ul>
+    </section>
+
+    <!-- TELA 4: A LETRA DO HINO -->
+    <section id="hino" hidden>
+      <button class="voltar" id="voltarHino">Voltar</button>
+      <h2 id="tituloHino"></h2>
+      <div class="navegacao">
+        <button class="anterior">Anterior</button>
+        <button class="proximo">Próximo</button>
+      </div>
+      <button class="favorito" id="btnFavorito">Marcar como favorito</button>
+      <pre id="letra"></pre>
+      <div class="navegacao">
+        <button class="anterior">Anterior</button>
+        <button class="proximo">Próximo</button>
+      </div>
+      <button class="compartilhar" id="btnCompartilhar">Compartilhar hino</button>
+      <p class="mensagem" id="mensagem" hidden></p>
+    </section>
+  </main>
+
+  <script src="hinos.js"></script>
+  <script src="programa.js"></script>
+</body>
+</html>
